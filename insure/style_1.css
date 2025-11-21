@@ -1,0 +1,748 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=DM+Serif+Display&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Karla', sans-serif;
+    color: hsl(216, 30%, 68%);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'DM Serif Display', serif;
+    color: hsl(256, 26%, 20%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    align-items: top;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header */
+.header {
+    background: white;
+    padding: 1.5rem 0;
+    position: relative;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav a {
+    color: hsl(216, 30%, 68%);
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: hsl(256, 26%, 20%);
+}
+
+.btn-outline {
+    border: 2px solid hsl(256, 26%, 20%);
+    padding: 0.7rem 1.5rem;
+    color: hsl(256, 26%, 20%);
+    font-weight: 700;
+    transition: all 0.3s;
+}
+
+.btn-outline:hover {
+    background: hsl(256, 26%, 20%);
+    color: white;
+}
+
+.hero .btn-outline {
+    border: 2px solid white !important;
+    color: white !important;
+    background: transparent;
+}
+
+.hero .btn-outline:hover {
+    background: white !important;
+    color: hsl(256, 26%, 20%) !important;
+}
+
+.nav .btn-outline:hover {
+    background: hsl(256, 26%, 20%) !important;
+    color: white !important;
+}
+
+/* Mobile Menu */
+.nav-toggle {
+    display: none;
+}
+
+.nav-toggle-label {
+    font-size: 2rem;
+    cursor: pointer;
+    display: none;
+}
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: hsl(256, 26%, 20%);
+    background-image: url('../images/bg-pattern-mobile-nav.svg');
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    padding-top: 10rem;
+    text-align: center;
+    transform: translateX(100%);
+    transition: transform 0.4s;
+    z-index: 999;
+}
+
+.mobile-menu ul {
+    list-style: none;
+}
+
+.mobile-menu a {
+    display: block;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 1rem;
+}
+
+.mobile-menu a.btn-outline {
+    border: 2px solid white;
+    color: white;
+    margin-top: 2rem;
+}
+
+.close-menu {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    color: white;
+    font-size: 3rem;
+    cursor: pointer;
+}
+
+.nav-toggle:checked~.mobile-menu {
+    transform: translateX(0);
+}
+
+/* Hero */
+.hero {
+    background: hsl(256, 26%, 20%);
+    color: white;
+    padding: 7rem 0 12rem;
+    position: relative;
+    padding: 105px 0 280px;
+    overflow: visible;
+}
+
+.hero>.container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content hr {
+    width: 150px;
+    margin-bottom: 3rem;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    color: white;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    position: absolute;
+    top: 110px;
+}
+
+.hero-content,
+.hero-image {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.hero-content hr {
+    margin-top: 0;
+}
+
+.pattern-left {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    top: 400px;
+    z-index: 990px;
+}
+
+.pattern-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+
+/* Features */
+.features {
+    padding: 10rem 0;
+    margin-top: 8rem;
+}
+
+.features hr {
+    width: 150px;
+    margin-bottom: 3rem;
+}
+
+.features h2 {
+    font-size: 3.5rem;
+    margin-bottom: 4rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.feature h3 {
+    font-size: 1.8rem;
+    margin: 1.5rem 0 1rem;
+    color: hsl(256, 26%, 20%);
+}
+
+.feature img {
+    height: 85px;
+}
+
+.cta {
+    position: relative;
+    background: hsl(256, 26%, 20%);
+    color: white;
+    margin: 150px auto;
+    overflow: hidden;
+    max-width: 1100px;
+}
+
+.cta .cta-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 70px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.cta h2 {
+    font-size: 3.5rem;
+    line-height: 1;
+    color: white;
+    margin: 0;
+}
+
+.btn-outline.invert {
+    border-color: white;
+    color: white;
+}
+
+.btn-outline.invert:hover {
+    background: white;
+    color: hsl(256, 26%, 20%);
+}
+
+.pattern-cta {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: auto;
+    z-index: 1;
+}
+
+.cta .btn-outline.invert {
+    border-color: white;
+    color: white;
+    padding: 0.8rem 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+.footer {
+    background: hsl(0, 0%, 98%);
+    padding: 4rem 0 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid hsl(273, 4%, 71%);
+}
+
+.social a {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+    color: hsl(216, 30%, 68%);
+}
+
+.social a:hover {
+    color: hsl(256, 26%, 20%);
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.footer-links h4 {
+    color: hsl(273, 4%, 51%);
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 0.8rem;
+    color: hsl(256, 26%, 20%);
+    font-weight: 700;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: 500px;
+    z-index: 0;
+}
+
+.footer-top,
+.footer-links {
+    position: relative;
+    z-index: 1;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+/* Large Screens (1441px and up) */
+@media (min-width: 1441px) {
+    .container {
+        max-width: 1440px;
+    }
+
+    .hero {
+        padding: 105px 0 280px;
+    }
+
+    .hero h1 {
+        font-size: 5rem;
+    }
+
+    .hero-image img {
+        max-width: 600px;
+    }
+}
+
+/* Medium Desktop (1025px - 1200px) - Fix for image overflow */
+@media (max-width: 1200px) {
+    .hero-image img {
+        max-width: 450px;
+        right: 0;
+    }
+}
+
+/* Large Tablets and Small Desktops (769px - 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3.8rem;
+    }
+
+    .hero-image img {
+        max-width: 480px;
+    }
+
+    .features h2 {
+        font-size: 3rem;
+    }
+
+    .cta h2 {
+        font-size: 3rem;
+    }
+}
+
+/* Medium Tablets (577px - 968px) */
+@media (max-width: 968px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .hero {
+        padding: 5rem 0 8rem;
+    }
+
+    .hero>.container {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .hero-content {
+        text-align: center;
+        max-width: 600px;
+    }
+
+    .hero-content hr {
+        margin: 0 auto 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .hero-image {
+        position: relative;
+    }
+
+    .hero-image img {
+        position: relative;
+        top: 0;
+        max-width: 100%;
+    }
+
+    .features {
+        padding: 8rem 0;
+        margin-top: 0;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .cta .cta-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .cta h2 {
+        font-size: 2.8rem;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem 2rem;
+    }
+}
+
+/* Small Tablets and Large Phones (481px - 768px) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav-toggle-label {
+        display: block;
+        color: hsl(256, 26%, 20%);
+    }
+
+    .hero {
+        padding: 0 0 5rem;
+        text-align: center;
+    }
+
+    .hero>.container {
+        flex-direction: column-reverse;
+        padding: 0;
+        gap: 0;
+    }
+
+    .hero-image {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .hero-image img {
+        position: relative;
+        top: 0;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .hero-content {
+        padding: 5rem 1.5rem 3rem;
+        background: hsl(256, 26%, 20%);
+        background-image: url('../images/bg-pattern-intro-left-mobile.svg');
+        background-repeat: no-repeat;
+        background-position: top left;
+    }
+
+    .hero-content hr {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+    }
+
+    .pattern-left,
+    .pattern-right {
+        display: none;
+    }
+
+    .features {
+        padding: 8rem 0 6rem;
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .features hr {
+        margin: 0 auto 2.5rem;
+    }
+
+    .features h2 {
+        font-size: 2.8rem;
+        margin-bottom: 3rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .feature h3 {
+        font-size: 1.6rem;
+    }
+
+    .cta {
+        margin: 100px 1.5rem;
+    }
+
+    .cta .cta-inner {
+        flex-direction: column;
+        text-align: center;
+        padding: 4rem 2rem;
+    }
+
+    .cta h2 {
+        font-size: 2.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .pattern-cta {
+        right: 0;
+        width: 50%;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 2rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        margin-top: 2.5rem;
+    }
+
+    .footer-links .col {
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid hsl(273, 4%, 81%);
+    }
+
+    .footer-links .col:last-child {
+        border-bottom: none;
+    }
+
+    .footer-links h4 {
+        margin-bottom: 1.5rem;
+    }
+
+    .social {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .social a {
+        margin-left: 0;
+    }
+}
+
+/* Mobile Phones (320px - 480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .header {
+        padding: 1.25rem 0;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .hero-content {
+        padding: 4rem 1.25rem 3rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .hero .btn-outline {
+        padding: 0.6rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .features {
+        padding: 6rem 0 5rem;
+    }
+
+    .features h2 {
+        font-size: 2.5rem;
+    }
+
+    .feature h3 {
+        font-size: 1.5rem;
+    }
+
+    .feature p {
+        font-size: 0.95rem;
+    }
+
+    .cta {
+        margin: 80px 1.25rem;
+    }
+
+    .cta .cta-inner {
+        padding: 3.5rem 1.5rem;
+    }
+
+    .cta h2 {
+        font-size: 2.2rem;
+        line-height: 1.1;
+    }
+
+    .cta .btn-outline.invert {
+        padding: 0.65rem 1.5rem;
+        font-size: 0.85rem;
+    }
+
+    .footer {
+        padding: 3rem 0 2.5rem;
+    }
+
+    .footer-logo {
+        width: 100px;
+    }
+
+    .social a {
+        font-size: 1.3rem;
+    }
+
+    .footer-links {
+        font-size: 0.85rem;
+    }
+
+    .footer-links h4 {
+        font-size: 0.85rem;
+    }
+}
+
+/* Extra Small Devices (up to 375px) */
+@media (max-width: 375px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .features h2 {
+        font-size: 2.2rem;
+    }
+
+    .cta h2 {
+        font-size: 2rem;
+    }
+}
